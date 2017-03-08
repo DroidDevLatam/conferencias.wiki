@@ -17,3 +17,5 @@
 | [Carlos Paulino](https://twitter.com/@carlospaulinor) | Build - Test - Ship - Repeat: Effective testing and delivery using Continuous Integration |[Diapositivas](https://goo.gl/lWmkOf)|
 | [Edgar Salvador Maurilio](http://twitter.com/@Salvador_Mau) | Testing for Good Developers with Clean Architecture | [Diapositivas](https://goo.gl/MjKjun)|
 | [Christian Gomez](http://twitter.com/@iyubinest) | Código Limpio en la UI Android | [Diapositivas](https://docs.google.com/presentation/d/1KbV8g1ew3BGFqQVWIQ8JLOQvAJhCKoJXX8QV8v-eTiI/mobilepresent?slide=id.g35f391192_00)|
+| [Juan Guillermo Gomez](http://twitter.com/@jggomezt) | Usando las APIs de Machine Learning en Android | [Diapositivas](https://speakerdeck.com/jggomez/machine-learning-apis-in-android) |
+| [Brian Castillo](http://twitter.com/@briansalvattore) | Android: Asíncrono vs Síncrono | [Diapositivas](https://goo.gl/5aVnJf)
